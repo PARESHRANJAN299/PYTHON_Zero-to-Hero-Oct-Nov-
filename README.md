@@ -31,7 +31,7 @@ PYTHON_Zero-to-Hero/
 ├── Day2_Operators_Conditions_Loops/
 │   └── day3_operators.ipynb
 ├── Day3_ForLoop_Break_Continue/
-│   └── (coming soon)
+│   └── day3_for_loops.py
 ├── Daily_Practice/
 │   └── (daily programs)
 └── README.md
