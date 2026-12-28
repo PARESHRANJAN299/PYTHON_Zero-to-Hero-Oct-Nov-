@@ -70,6 +70,8 @@ Become a strong **Data Engineer** with solid Python fundamentals.
 - While loop: counter, condition, update
 - For loop: `range()`, iterating lists
 - Break & Continue
+- Aggregations with loops: sum, count, average, min, max, filter+count (see `Day3_ForLoop_Break_Continue/day3_aggregation_practice.py`)
+- Personal notes: see `LEARNING_LOG.md`
 
 ---
 
